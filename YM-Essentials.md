@@ -1,6 +1,6 @@
 # YM Essentials
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/c1329f98-c722-4753-bceb-ba078c43e53c" width="5%" align="left">
+  <img src="https://github.com/user-attachments/assets/7cfbd831-de08-4edd-8a54-fcba0a46c3a3" width="5%" align="left">
 </div>
 
 <p align="center">
