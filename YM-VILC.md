@@ -56,5 +56,5 @@ Download on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/ym-veil-ir
 
 ## Q.A
 
-### Lights are suddenly turning off but should be on.
-You've reached your maximal point or area lights limit. You can 
+### Q:I have a lot of lights and sometimes some lights doesnt turn on! :(
+A:You've reached your maximal point or area lights limit. Make sure you checked your VILC settings and cranked up that point and area lights!
