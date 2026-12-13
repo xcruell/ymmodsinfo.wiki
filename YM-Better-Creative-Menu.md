@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <strong>The to your modded Creative Inventory suffering.</strong><br>
+  <strong>The solution to your modded Creative Inventory suffering.</strong><br>
   Simple by design.
 </p>
 
