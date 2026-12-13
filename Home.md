@@ -41,3 +41,17 @@ Welcome to the YesMenn! Mod Wiki! Here you'll find tutorials, documentation, cha
     VILC draws the Veil lights itself, with or without a shaderpack.
   </p>
 </div>
+
+---
+
+<div align="center">
+  <a href="https://github.com/xcruell/ymmodsinfo/wiki/YM-Essentials">
+    <img src="https://github.com/user-attachments/assets/c1329f98-c722-4753-bceb-ba078c43e53c" width="100">
+    <br>
+    <strong>YM Essentials</strong>
+  </a>
+  <p>
+    YM Essentials gives you easy control with the help of a GUI.<br>
+    You can take direct actions, without using chat commands.
+  </p>
+</div>
