@@ -46,7 +46,7 @@ Welcome to the YesMenn! Mod Wiki! Here you'll find tutorials, documentation, cha
 
 <div align="center">
   <a href="https://github.com/xcruell/ymmodsinfo/wiki/YM-Essentials">
-    <img src="https://github.com/user-attachments/assets/c1329f98-c722-4753-bceb-ba078c43e53c" width="100">
+    <img src="https://github.com/user-attachments/assets/7cfbd831-de08-4edd-8a54-fcba0a46c3a3" width="100">
     <br>
     <strong>YM Essentials</strong>
   </a>
