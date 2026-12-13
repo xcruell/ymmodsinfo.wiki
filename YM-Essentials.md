@@ -1,6 +1,6 @@
 # YM Essentials
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/7cfbd831-de08-4edd-8a54-fcba0a46c3a3" width="5%" align="left">
+  <img src="https://github.com/user-attachments/assets/c1329f98-c722-4753-bceb-ba078c43e53c" width="5%" align="left">
 </div>
 
 <p align="center">
@@ -22,6 +22,9 @@ You can also **favorite individual mods** and access them through a dedicated Fa
 
 # Functions
 
+<img width="100%" alt="grafik" src="https://github.com/user-attachments/assets/6c7add98-b52b-4a17-89bf-bd037d1d9286" />
+
+
 
 <img width="30%" alt="Unbenannt" src="https://github.com/user-attachments/assets/ec8a672f-7671-4201-95ce-3f32072504fc" />
 <img width="30%" alt="grafik" src="https://github.com/user-attachments/assets/4df267a4-03d6-487c-a8e6-699dddbb01ce" />
@@ -30,6 +33,8 @@ You can also **favorite individual mods** and access them through a dedicated Fa
 <img width="30%" alt="grafik" src="https://github.com/user-attachments/assets/8d7ecbee-d466-4f0b-920b-08d8185f941a" />
 <img width="30%" alt="grafik" src="https://github.com/user-attachments/assets/5302f8c8-fddf-489e-a1d4-0a465ae39841" />
 <img width="30%" alt="grafik" src="https://github.com/user-attachments/assets/0c3a38b3-78ce-4159-a4a7-08c07766e2a2" />
+<img width="30%" alt="grafik" src="https://github.com/user-attachments/assets/14b1daa8-67bb-4ab0-a6b7-766717d32459" />
+
 <img width="40%" alt="grafik" src="https://github.com/user-attachments/assets/5ff7b69d-1701-41f9-b1a5-73df0121d4cb" />
 
 
