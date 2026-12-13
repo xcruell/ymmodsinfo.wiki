@@ -1,31 +1,29 @@
-# YesMenn Github-Hub
+# YesMenn! GitHub Hub
 
-Welcome to our Mod-Wiki. Here you can find tutorials and changelogs.
+<img src="https://github.com/user-attachments/assets/35b4c5ab-eaf6-4d0f-b246-a1b8afb270a9" width="85" align="left"> YesMenn!
+<p>
+  <strong>MODDING · ENGINEERING · QUESTIONABLE DECISIONS</strong>
+</p>
+<br clear="left">
 
-***
+Welcome to the YesMenn! Mod Wiki! Here you'll find tutorials, documentation, changelogs and everything else related to our mods.
 
 ## Our Mods
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/6d182c6d-0812-4b52-a33d-c34ef431a1e3" width="8%" align="left">
-</div>
-
-<p align="center">
-  <strong>YM Ducttape<br></strong>
-The Coremod of all our YesMenn! mods.<br>
- It holds the code they share: the YesMenn! creative tab, the look of all YM screens and the YM Hub, <br>where you find all installed YM mods, their settings and updates.
-</p>
+<div align="center">   <a href="https://github.com/xcruell/ymmodsinfo/wiki/YM-Ductape">     <img src="https://github.com/user-attachments/assets/6d182c6d-0812-4b52-a33d-c34ef431a1e3" width="100">     <br>     <strong>YM DuctTape</strong>   </a>   <p>     The Coremod of all our YesMenn! mods.<br>
+ It holds the code they share: the YesMenn! creative tab, the look of all YM screens and the YM Hub, <br>where you find all installed YM mods, their settings and updates.</div>
 
 ---
 
+
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/f0fdaa56-c10a-4efb-a075-8cfd59afb863" width="8%" align="left">
+  <a href="https://github.com/xcruell/ymmodsinfo/wiki/YM-Better-Creative-Menu">
+    <img src="https://github.com/user-attachments/assets/f0fdaa56-c10a-4efb-a075-8cfd59afb863" width="100">
+    <br>
+    <strong>YM Better Creative Menu</strong>
+  </a>
+  <p>
+    The solution to your modded Creative Inventory suffering.<br>
+    Simple by design. Stupidly useful by nature.
+  </p>
 </div>
-
-<p align="center">
-  <strong>YM Better Creative Menu<br></strong>
-The solution to your modded Creative Inventory suffering.<br>
-  Simple by design.
-</p>
-
-
