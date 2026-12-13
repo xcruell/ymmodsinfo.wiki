@@ -1,6 +1,10 @@
 # YM Duct Tape
 
-<img width="128" height="128" alt="grafik" src="https://github.com/user-attachments/assets/50517fb4-fd8f-484b-b463-3b194b9b6848" /> 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/50517fb4-fd8f-484b-b463-3b194b9b6848" width="10%" align="left">
+  <p>
+  </p>
+</div>
 
 > [!NOTE]
 > YM Duct Tape is our coremod. It doesnt add any gameplay content.
