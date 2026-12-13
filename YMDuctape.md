@@ -1,5 +1,12 @@
 # YM Duct Tape
 
+<img width="128" height="128" alt="grafik" src="https://github.com/user-attachments/assets/50517fb4-fd8f-484b-b463-3b194b9b6848" /> 
+
+> [!NOTE]
+> YM Duct Tape is our coremod. It doesnt add any gameplay content.
+
+**For optimal compatibility, we recommend always using the latest versions of all YesMenn mods.**
+
 <html><body>
 <!--StartFragment--><h2>Requirements</h2>
 
@@ -26,7 +33,23 @@ NeoForge or Fabric | NeoForge 21.1.265+ / Fabric Loader 0.20.1+ with Fabric API
 
 # Configuration
 
-![alt]()
+<img width="37" height="36" alt="grafik" src="https://github.com/user-attachments/assets/46aa6de7-b6f5-42f2-b683-c8579cf75a09" />     Ductape alone only offers you limited options:
+
+* Styles and animations
+* Checking for Updates
+* Overview our Mods
+
+# Download
+Download on [Modrinth](https://modrinth.com/mod/ym-ducttape)
+
+Download on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/ym-duct-tape)
+
+
+
+
+
+
+
 
 
 
