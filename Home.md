@@ -24,6 +24,20 @@ Welcome to the YesMenn! Mod Wiki! Here you'll find tutorials, documentation, cha
   </a>
   <p>
     The solution to your modded Creative Inventory suffering.<br>
-    Simple by design. Stupidly useful by nature.
+    Simple by design.
+  </p>
+</div>
+
+---
+
+<div align="center">
+  <a href="https://github.com/xcruell/ymmodsinfo/wiki/YM-Better-Creative-Menu">
+    <img src="https://github.com/user-attachments/assets/c00a2c34-11aa-400b-9acc-040ef24a6a2d" width="100">
+    <br>
+    <strong>Veil Iris Lights Compat (VILC)</strong>
+  </a>
+  <p>
+    Veil lights that keep working with Iris shaderpacks.<br>
+    VILC draws the Veil lights itself, with or without a shaderpack.
   </p>
 </div>
